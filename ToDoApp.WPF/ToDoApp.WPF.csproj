@@ -9,7 +9,7 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\..\ToDoList.Data\ToDoList.Data\ToDoApp.Data.csproj" />
+    <ProjectReference Include="..\ToDoList.Data\ToDoList.Data\ToDoApp.Data.csproj" />
   </ItemGroup>
 
 </Project>
