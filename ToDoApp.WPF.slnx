@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../ToDoList.Data/ToDoList.Data/ToDoApp.Data.csproj" />
+  <Project Path="ToDoApp.WPF/ToDoApp.WPF.csproj" />
+</Solution>
